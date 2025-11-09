@@ -1,0 +1,14 @@
+# Virtual Environment
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Sensitive data (like your API key if you use a .env file later)
+.env
